@@ -1,6 +1,6 @@
 # MamaFirst.AI
 
-A gentle chat companion for first-time mums in Singapore, from the third trimester to baby's first birthday.
+A gentle chat companion for first-time mums in Singapore, from the third trimester to baby's first birthday. 
 
 **Live site: [mamafirst-ai.vercel.app](https://mamafirst-ai.vercel.app)**
 
